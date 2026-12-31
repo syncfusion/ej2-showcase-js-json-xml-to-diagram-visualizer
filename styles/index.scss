@@ -92,7 +92,9 @@ html, body {
     font-weight: 600;
     margin-right: 24px;
     color: #333333;
-    width: 220px;
+    margin-top: 0;
+    margin-bottom: 0;
+    white-space: nowrap;
 }
 
 .navbar button {
